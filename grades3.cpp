@@ -1,25 +1,32 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int marks1 = 88 , marks2 = 45;
-    int attendance1 = 92 , attendance2 = 80;
-    if ( marks1>=85 && attendance1>=90){
+    int marks = 88 ;
+    int attendance = 92 ;
+    if ( marks>=85 && attendance>=90){
         
         cout<<"distinction"<<"\n";
     }
-    else if ( marks1>50 && attendance1>=75){
+    else if ( marks>=50 || attendance>=75){
         cout<<"pass"<<"\n";
         
     }
-    else cout<<"fail";
-    if ( marks2>=85 && attendance2>=90){
+    else cout<<"fail"<<"\n";
+
+    marks= 45;
+    attendance = 80;
+    if ( marks>=85 && attendance>=90){
         cout<<"distinction"<<"\n";
     }
-    else if ( marks2>50 && attendance2>=75){
+    else if ( marks>=50 || attendance>=75){
         cout<<"pass"<<"\n";
 
     }
-    else cout<<"fail";
+    else cout<<"fail"<<"\n";
 }
 
-both the condition of first if-else is true so we get distinction and for second question the marks and attendance both are not equal to the if part os condition to if else and then condition does not satisfy and at last else print fail
+// First part : marks = 88>=85 true & attendance>=90 true (both true ) print distinction
+//
+
+//Second part: marks = 45>=85 false & attendance>= 90 false (both false )  then checks marks >=50 (false) or attendence >=75 (true) print true
+//
